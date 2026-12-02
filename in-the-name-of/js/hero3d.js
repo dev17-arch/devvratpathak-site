@@ -1562,6 +1562,8 @@ const Sound = (() => {
       master.gain.value = on ? SOUND_MASTER : 0;
       master.connect(ctx.destination);
       if (ctx.state === 'suspended') ctx.resume().catch(() => {});   // Safari may hand over a context that is not running yet
+      // arriving from the homepage there was no click here yet: the sound starts with the first tap or key
+      if (ctx.state === 'suspended') for (const type of ['pointerdown', 'keydown', 'touchstart']) addEventListener(type, () => ctx.resume().catch(() => {}), { once: true, passive: true });
       tracks.forEach(load);
     },
     update(t) { if (ctx) for (const tr of tracks) if (tr.gain) tr.gain.gain.setTargetAtTime(clamp(level(tr.points, t)), ctx.currentTime, 0.2); },
@@ -1588,7 +1590,11 @@ function bin(src) {     // a film, reporting how much of it has arrived
   });
 }
 let sceneReady = false, shown = 0;
-const PRELOAD_MIN_MS = 4200, preStart = performance.now();
+// Arriving from the homepage's book (?from=home): the homepage has already shown this preloader's frame and fetched
+// the films, so the counter runs quickly and the hall opens without waiting for Enter.
+const FROM_HOME = new URLSearchParams(location.search).get('from') === 'home';
+if (FROM_HOME) history.replaceState(null, '', location.pathname);
+const PRELOAD_MIN_MS = FROM_HOME ? 700 : 4200, preStart = performance.now();
 function tickPreloader(now) {
   const actual = arrived.reduce((a, b) => a + b, 0) / arrived.length * 100;
   const u = clamp((now - preStart) / PRELOAD_MIN_MS);
@@ -1604,6 +1610,7 @@ function tickPreloader(now) {
 }
 function preloaderReady() {
   pre.classList.add('is-full');
+  if (FROM_HOME) { setTimeout(() => el('enterBtn').click(), 500); return; }
   setTimeout(() => {   // the frame draws in to become the Enter button
     el('preEnter').hidden = false; el('preHint').hidden = false;
     const frame = el('preFrame'), r = el('enterBtn').getBoundingClientRect();

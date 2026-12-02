@@ -9,13 +9,13 @@
   <meta property="og:description" content="Hardware for AI, research on AI memory, and writing on law and empire." />
   <meta property="og:url" content="https://devvratpathak.com/" />
   <meta property="og:image" content="https://devvratpathak.com/in-the-name-of/assets/og.jpg" />
-  <meta name="theme-color" content="#060504" />
+  <meta name="theme-color" content="#14110e" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23060504'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Arial Narrow,Arial' font-weight='700' font-size='19' fill='%23efe8dc'%3EDP%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;900&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap" rel="stylesheet" />
-  <script type="module" crossorigin src="./app/index-Dix_mCkW.js"></script>
-  <link rel="stylesheet" crossorigin href="./app/index-CQW6yHuF.css">
+  <script type="module" crossorigin src="./app/index-BIpVT6Mx.js"></script>
+  <link rel="stylesheet" crossorigin href="./app/index-C_6uqBNN.css">
 </head>
 <body class="is-intro">
   <canvas id="gl" aria-hidden="true"></canvas>
@@ -27,8 +27,9 @@
       <a href="#detent" data-go="detent">Detent</a>
       <a href="#processor" data-go="processor">Processor</a>
       <a href="#research" data-go="research">Research</a>
-      <a href="#book" data-go="book">Book</a>
       <a href="#record">Record</a>
+      <a href="#writing">Writing</a>
+      <a href="#book" data-go="book">Book</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -67,17 +68,10 @@
       <p>Less memory per conversation means more people per GPU, much longer context, and chips that need far less of their scarcest part. I'm testing it on my own GPU, with AMD's AI developer program.</p>
     </article>
 
-    <article class="panel panel--right" id="p-book">
-      <p class="panel__kicker">The book</p>
-      <h2>In the Name Of</h2>
-      <p>A two-volume world history of what religion did to empires, and what empires did to religion. Nine parts, from Legitimacy to New Altars.</p>
-      <p class="vols"><span>Volume one<br /><i>Power writing theology</i></span><span>Volume two<br /><i>Theology moving power</i></span></p>
-      <a class="panel__link" href="in-the-name-of/">Walk into the book</a>
-    </article>
 
     <section class="end" id="p-end">
       <h2>Hardware. Research.<br />Law. History.</h2>
-      <p>The record, the writing and the rest are below.</p>
+      <p>The record and the writing are below. The book is at the very end.</p>
     </section>
 
     <div class="progress" aria-hidden="true"><i id="bar"></i></div>
@@ -85,21 +79,87 @@
 
   <div class="spacer" id="top"></div>
 
+  <div class="nogl" id="nogl"><p>The 3D desk at the top of this page needs WebGL, which this browser has turned off. Everything else is below.</p></div>
   <main class="content">
     <section class="record" id="record">
-      <h2 class="big">Track record</h2>
-      <ol class="rows">
-        <li><span class="y">2026</span><div><h3>Emergent Ventures grant</h3><p>Awarded after an interview with Tyler Cowen, to fund the first Detent prototypes.</p></div></li>
-        <li><span class="y">2026</span><div><h3>Text Is the Cache, and AMD's AI Developer Program</h3><p>Started research on rebuilding AI memory from text, with experiments on my own GPU.</p></div></li>
-        <li><span class="y">2026</span><div><h3>Built a four-engine processor</h3><p>Designed in Verilog from scratch, running on an FPGA and switching engines while it runs.</p></div></li>
-        <li><span class="y">2026</span><div><h3>Paper submitted</h3><p>My research paper on Big Tech and state power, written with a mentor, is under journal review.</p></div></li>
-        <li><span class="y">2026</span><div><h3>High commendation, John Locke Institute</h3><p>Shortlisted, then highly commended, in one of the most competitive essay competitions for students worldwide.</p></div></li>
-        <li><span class="y">2026</span><div><h3>Two internships</h3><p>Legal intern at Pharmint on corporate and commercial law, and a government and social impact internship with the Government of Uttar Pradesh.</p></div></li>
-        <li><span class="y">2025</span><div><h3>Finalist, World Series of Innovation</h3><p>The NFTE World Series of Innovation, in PayPal's small business challenge.</p></div></li>
-        <li><span class="y">2025</span><div><h3>National tutor, UPchieve</h3><p>Certified to tutor students across the US for free, and still tutoring.</p></div></li>
-        <li><span class="y">2024</span><div><h3>Contract Law, HarvardX</h3><p>Followed in 2025 by Corporate and Commercial Law from the University of Illinois.</p></div></li>
-        <li><span class="y">2024</span><div><h3>Co-founded Codevidya</h3><p>A nonprofit teaching coding and digital literacy to children in underprivileged communities in India.</p></div></li>
+      <div class="record__head">
+        <h2 class="big">Track record</h2>
+        <p class="record__year" aria-hidden="true"><b id="recYear">2024</b></p>
+      </div>
+      <ol class="tl" id="tl">
+        <li><span class="tl__dot"></span><span class="y">2024</span><div><h3>Co-founded Codevidya</h3><p>A nonprofit teaching coding and digital literacy to children in underprivileged communities in India.</p></div></li>
+        <li><span class="tl__dot"></span><span class="y">2024</span><div><h3>Contract Law, HarvardX</h3><p>Harvard's online course in contract law, followed in 2025 by Corporate and Commercial Law from the University of Illinois.</p></div></li>
+        <li><span class="tl__dot"></span><span class="y">2025</span><div><h3>National tutor, UPchieve</h3><p>Certified to tutor students across the US for free, and still tutoring.</p></div></li>
+        <li><span class="tl__dot"></span><span class="y">2025</span><div><h3>Finalist, World Series of Innovation</h3><p>The NFTE World Series of Innovation, in PayPal's small business challenge.</p></div></li>
+        <li><span class="tl__dot"></span><span class="y">2026</span><div><h3>High commendation, John Locke Institute</h3><p>Shortlisted, then highly commended, in one of the most competitive essay competitions for students worldwide.</p></div></li>
+        <li><span class="tl__dot"></span><span class="y">2026</span><div><h3>Two internships</h3><p>Legal intern at Pharmint on corporate and commercial law, and a government and social impact internship with the Government of Uttar Pradesh.</p></div></li>
+        <li><span class="tl__dot"></span><span class="y">2026</span><div><h3>Built a four-engine processor</h3><p>Designed in Verilog from scratch, running on an FPGA and switching engines while it runs.</p></div></li>
+        <li><span class="tl__dot"></span><span class="y">2026</span><div><h3>Emergent Ventures grant</h3><p>Awarded after an interview with Tyler Cowen, to fund the first Detent prototypes.</p></div></li>
+        <li><span class="tl__dot"></span><span class="y">2026</span><div><h3>Text Is the Cache, and AMD's AI Developer Program</h3><p>Started research on rebuilding AI memory from text, with experiments on my own GPU.</p></div></li>
+        <li><span class="tl__dot"></span><span class="y">2026</span><div><h3>Paper submitted</h3><p>My research paper on Big Tech and state power, written with a mentor, is under journal review.</p></div></li>
       </ol>
+    </section>
+
+    <section class="lens" id="writing" aria-label="The Civic Lens">
+      <div class="lens__pin">
+        <header class="lens__mast">
+          <p class="lens__kicker">Writing, every Friday</p>
+          <h2 class="lens__title">The Civic Lens</h2>
+          <p class="lens__dek">A publication I write and edit. Each week, one strange, real case where the law runs into the edge of what it was built for, told as a story and explained for people who aren't lawyers.</p>
+          <a class="lens__cta" href="https://www.civiclens.blog/">Read The Civic Lens</a>
+        </header>
+        <div class="lens__rail">
+          <div class="lens__track" id="lensTrack">
+            <article class="clip">
+              <p class="clip__meta"><span>13 Nov 2026</span><span>Rights of nature</span></p>
+              <h3><a href="https://www.civiclens.blog/2026/11/the-river-that-became-person-and.html">The River That Became a Person, and the Guardians Who Did Not Want the Job</a></h3>
+              <p class="clip__open">On 20 March 2017, two judges of the Uttarakhand High Court took a step that no Indian court had taken before.</p>
+              <span class="clip__read">Read the case</span>
+            </article>
+            <article class="clip">
+              <p class="clip__meta"><span>6 Nov 2026</span><span>Immigration</span></p>
+              <h3><a href="https://www.civiclens.blog/2026/11/deported-to-nowhere-man-no-country.html">Deported to Nowhere: The Man No Country Would Take Back</a></h3>
+              <p class="clip__open">In 1948 a boy named Kestutis Zadvydas was born in a displaced persons camp in Germany.</p>
+              <span class="clip__read">Read the case</span>
+            </article>
+            <article class="clip">
+              <p class="clip__meta"><span>1 Nov 2026</span><span>Copyright</span></p>
+              <h3><a href="https://www.civiclens.blog/2026/11/can-monkey-own-its-own-selfie.html">Can a Monkey Own Its Own Selfie?</a></h3>
+              <p class="clip__open">In 2011, the British wildlife photographer David Slater travelled to the Indonesian island of Sulawesi to photograph crested macaques.</p>
+              <span class="clip__read">Read the case</span>
+            </article>
+            <article class="clip">
+              <p class="clip__meta"><span>25 Oct 2026</span><span>Self-incrimination</span></p>
+              <h3><a href="https://www.civiclens.blog/2026/10/can-police-make-your-thumb-testify.html">Can the Police Make Your Thumb Testify?</a></h3>
+              <p class="clip__open">In 2021, an FBI agent sat across from a man arrested in connection with the riot at the United States Capitol.</p>
+              <span class="clip__read">Read the case</span>
+            </article>
+            <article class="clip">
+              <p class="clip__meta"><span>24 Aug 2026</span><span>Identity in law</span></p>
+              <h3><a href="https://www.civiclens.blog/2026/08/the-ship-that-slowly-became-different.html">The Ship That Slowly Became a Different Ship</a></h3>
+              <p class="clip__open">There is an old problem, older than Plutarch but attributed to him, about a ship.</p>
+              <span class="clip__read">Read the case</span>
+            </article>
+            <article class="clip">
+              <p class="clip__meta"><span>17 Aug 2026</span><span>Defamation</span></p>
+              <h3><a href="https://www.civiclens.blog/2026/08/can-you-libel-dead.html">Can You Libel the Dead?</a></h3>
+              <p class="clip__open">Imagine that tomorrow a national newspaper carries a detailed and entirely made up story that a man who died last year…</p>
+              <span class="clip__read">Read the case</span>
+            </article>
+            <article class="clip">
+              <p class="clip__meta"><span>10 Aug 2026</span><span>Legal status</span></p>
+              <h3><a href="https://www.civiclens.blog/2026/08/the-man-who-was-legally-dead-while.html">The Man Who Was Legally Dead While Standing in the Courtroom</a></h3>
+              <p class="clip__open">Donald Miller Jr., a sixty-one-year-old man, walked into the Hancock County Probate Court in Findlay, Ohio.</p>
+              <span class="clip__read">Read the case</span>
+            </article>
+            <a class="clip clip--more" href="https://www.civiclens.blog/">
+              <span>Every case so far, and a new one each Friday</span>
+              <b>civiclens.blog</b>
+            </a>
+          </div>
+        </div>
+        <div class="lens__progress" aria-hidden="true"><i id="lensBar"></i></div>
+      </div>
     </section>
 
     <section class="more" id="more">
@@ -107,17 +167,6 @@
         <h2 class="big">Codevidya</h2>
         <p class="lede">A nonprofit I co-founded in 2024 that teaches coding and digital literacy to children from underprivileged communities in India, with free lessons written for complete beginners.</p>
         <p class="stat"><b data-count="1450">0</b> students reached</p>
-      </article>
-      <article class="work">
-        <h2 class="big">The Civic Lens</h2>
-        <p class="lede">A weekly publication I write and edit: strange, real cases where the law runs into the edge of what it was built for, explained for people who aren't lawyers.</p>
-        <ul class="posts">
-          <li><a href="https://civiclens.blog/">The River That Became a Person</a><span>Nov 2026</span></li>
-          <li><a href="https://civiclens.blog/">Deported to Nowhere</a><span>Nov 2026</span></li>
-          <li><a href="https://civiclens.blog/">Can a Monkey Own Its Own Selfie?</a><span>Nov 2026</span></li>
-          <li><a href="https://civiclens.blog/">Can the Police Make Your Thumb Testify?</a><span>Oct 2026</span></li>
-        </ul>
-        <a class="panel__link" href="https://civiclens.blog/">civiclens.blog</a>
       </article>
       <article class="work">
         <h2 class="big">Big Tech and state power</h2>
@@ -129,10 +178,29 @@
     <section class="contact" id="contact">
       <h2 class="huge">Let's build something</h2>
       <a class="mail" href="mailto:devvratpathak.dp@gmail.com">devvratpathak.dp@gmail.com</a>
-      <p class="links"><a href="https://github.com/dev17-arch">GitHub</a><a href="https://detentdesk.com/">Detent</a><a href="https://civiclens.blog/">The Civic Lens</a><a href="in-the-name-of/">In the Name Of</a></p>
+      <p class="links"><a href="https://github.com/dev17-arch">GitHub</a><a href="https://detentdesk.com/">Detent</a><a href="https://www.civiclens.blog/">The Civic Lens</a><a href="in-the-name-of/">In the Name Of</a></p>
+      <p class="onward">One more thing. Keep scrolling for the book.</p>
     </section>
   </main>
 
-  <div class="nogl" id="nogl"><p>This page needs WebGL. Open it in a current browser to see the desk.</p></div>
+  <!-- the finale: back to the desk, into the book, into the film -->
+  <div class="spacer spacer--finale" id="book"></div>
+  <div class="flayer" id="flayer">
+    <article class="panel panel--right" id="p-book">
+      <p class="panel__kicker">The book</p>
+      <h2>In the Name Of</h2>
+      <p>A two-volume world history of what religion did to empires, and what empires did to religion. Nine parts, from Legitimacy to New Altars.</p>
+      <p class="vols"><span>Volume one<br /><i>Power writing theology</i></span><span>Volume two<br /><i>Theology moving power</i></span></p>
+      <p class="panel__hint">Keep scrolling to walk into it.</p>
+    </article>
+  </div>
+  <div class="tofilm" id="tofilm" aria-hidden="true">
+    <p class="tofilm__top">A book in progress, two volumes</p>
+    <div class="tofilm__frame"><p>In the<br />Name Of</p></div>
+    <p class="tofilm__count">000</p>
+    <p class="tofilm__status">Rising</p>
+  </div>
+
+  
 </body>
 </html>
