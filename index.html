@@ -11,9 +11,35 @@
   <meta property="og:image" content="https://devvratpathak.com/in-the-name-of/assets/og.jpg" />
   <meta name="theme-color" content="#14110e" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23060504'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Arial Narrow,Arial' font-weight='700' font-size='19' fill='%23efe8dc'%3EDP%3C/text%3E%3C/svg%3E" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;900&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;1,7..72,400&display=swap" rel="stylesheet" />
+  <link rel="canonical" href="https://devvratpathak.com/" />
+  <!-- the two faces the first screen needs, fetched before anything else so the text never jumps when they arrive -->
+  <link rel="preload" href="fonts/big-shoulders-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/literata-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <style>@font-face{font-family:Big Shoulders Display;font-weight:500;font-display:swap;src:url(fonts/big-shoulders-display-latin-500-normal.woff2)format("woff2")}@font-face{font-family:Big Shoulders Display;font-weight:700;font-display:swap;src:url(fonts/big-shoulders-display-latin-700-normal.woff2)format("woff2")}@font-face{font-family:Big Shoulders Display;font-weight:900;font-display:swap;src:url(fonts/big-shoulders-display-latin-900-normal.woff2)format("woff2")}@font-face{font-family:Literata;font-weight:400;font-display:swap;src:url(fonts/literata-latin-400-normal.woff2)format("woff2")}@font-face{font-family:Literata;font-weight:500;font-display:swap;src:url(fonts/literata-latin-500-normal.woff2)format("woff2")}@font-face{font-family:Literata;font-weight:600;font-display:swap;src:url(fonts/literata-latin-600-normal.woff2)format("woff2")}@font-face{font-family:Literata;font-style:italic;font-weight:400;font-display:swap;src:url(fonts/literata-latin-400-italic.woff2)format("woff2")}</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://devvratpathak.com/#person",
+        "name": "Devvrat Pathak",
+        "url": "https://devvratpathak.com/",
+        "email": "mailto:devvratpathak.dp@gmail.com",
+        "description": "Builds hardware for AI, researches how to make it cheaper to run, and writes about the law and history of power.",
+        "knowsAbout": ["AI hardware", "FPGA design", "Verilog", "AI inference memory", "Law", "History"],
+        "sameAs": ["https://github.com/dev17-arch", "https://detentdesk.com/", "https://www.civiclens.blog/"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://devvratpathak.com/#website",
+        "url": "https://devvratpathak.com/",
+        "name": "Devvrat Pathak",
+        "author": { "@id": "https://devvratpathak.com/#person" }
+      }
+    ]
+  }
+  </script>
   <script type="module" crossorigin src="./app/index-CvmTY4eO.js"></script>
   <link rel="stylesheet" crossorigin href="./app/index-CKoUz3_2.css">
 </head>
