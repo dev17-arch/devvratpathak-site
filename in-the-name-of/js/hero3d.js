@@ -621,15 +621,15 @@ const hallParts = [...hallBody, fogWindow, fogFloor, fogWall, haze, dust];
 const QUALITY = [
   { canvas: 8.3, hall: 3.4, samples: 4, mirror: 0.5, every: 2, shade: true, bloom: true },
   { canvas: 8.3, hall: 2.7, samples: 4, mirror: 0.5, every: 2, shade: true, bloom: true },
-  { canvas: 6.2, hall: 2.1, samples: 4, mirror: 0.55, every: 2, shade: true, bloom: true },
-  { canvas: 4.2, hall: 1.5, samples: 4, mirror: 0.55, every: 2, shade: true, bloom: true },
-  { canvas: 3.2, hall: 1.0, samples: 4, mirror: 0.55, every: 2, shade: true, bloom: true },
+  { canvas: 6.2, hall: 2.1, samples: 2, mirror: 0.55, every: 2, shade: true, bloom: true },
+  { canvas: 4.2, hall: 1.5, samples: 2, mirror: 0.55, every: 2, shade: true, bloom: true },
+  { canvas: 3.2, hall: 1.0, samples: 2, mirror: 0.55, every: 2, shade: true, bloom: true },
   { canvas: 2.4, hall: 0.62, samples: 2, mirror: 0.45, every: 3, shade: false, bloom: true },
   { canvas: 1.8, hall: 0.4, samples: 2, mirror: 0, every: 1, shade: false, bloom: false },
 ];
 const askedLevel = new URLSearchParams(location.search).get('q');
 const fixedLevel = askedLevel !== null && askedLevel !== '' && !!QUALITY[+askedLevel];
-let level = fixedLevel ? +askedLevel : smallScreen ? 4 : finePointer ? 0 : 3;
+let level = fixedLevel ? +askedLevel : smallScreen ? 5 : finePointer ? 2 : 4;   // start lighter; the timing below still moves it down if needed
 const FRAME_MS = 13.5;   // a frame of the hall has to be drawn within this for 60 a second, with a little room left for the browser
 
 /* ---------- (The real hall) What a lens, film and soft light add.
@@ -1493,8 +1493,8 @@ function frame(now) {
   }
   if (hall3d && !still && !hold && entered && !fixedLevel && !document.hidden && took < 250) {   // (a frame a quarter of a second late is a tab held back by the browser, not a slow drawing)
     if (pace.skip > 0) pace.skip--; else { pace.n++; if (took > pace.limit) pace.slow++; }
-    if (pace.n >= 90) {
-      if (pace.slow > 30 && level < QUALITY.length - 1) { level++; resize(); pace.skip = 30; }
+    if (pace.n >= 60) {
+      if (pace.slow > 15 && level < QUALITY.length - 1) { level++; resize(); pace.skip = 30; }
       pace.n = pace.slow = 0;
     }
   }
