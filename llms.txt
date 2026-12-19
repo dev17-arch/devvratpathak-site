@@ -14,6 +14,8 @@
 - [In the Name Of](https://devvratpathak.com/in-the-name-of/): A two-volume world history in progress about what religion did to empires and what empires did to religion. Nine parts, from Legitimacy to New Altars. The page is an interactive scroll built around Thomas Cole's paintings and needs WebGL.
 - [The Civic Lens](https://civiclens.blog/): A blog of legal commentary on odd cases where the law meets situations it never anticipated, explained through real court cases.
 
+- [Resume](https://devvratpathak.com/resume/): Projects, research, experience and recognition on one page, with a PDF download.
+
 ## Notes
 
 - The home page uses WebGL for the 3D scene. All text content is also present in the page HTML.
