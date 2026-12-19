@@ -5,7 +5,7 @@
 ## Projects
 
 - [Detent](https://detentdesk.com/): A desk console that keeps people in charge of AI agents. Agents keep working, and anything that cannot be undone, such as a force push or a payment, waits for one full turn of a knob and a press. Devvrat designed the enclosure, controller board and approval flow.
-- [Ember Silicon](https://embersilicon.com/): A chip company in early stages, building an AI chip around the "Text Is the Cache" idea: keep only the words of a conversation and rebuild the model's memory when it is needed, so each conversation uses far less GPU memory.
+- [Ember Silicon](https://embersilicon.com/): A chip company in early stages, building Text Memory, which lets a GPU hold long AI conversations in far less memory (about 14 times less in early tests).
 - [Reconfigurable FPGA processor](https://devvratpathak.com/): A processor written in Verilog for the Nexys A7 board, with four compute engines (orbital physics, wireframe 3D, AES encryption, ray tracing) that the board swaps between while running, using partial reconfiguration.
 
 ## Research and writing
