@@ -1,0 +1,20 @@
+# Devvrat Pathak
+
+> Personal site of Devvrat Pathak, a student who builds hardware for AI, researches how to make AI cheaper to run, and writes about the law and history of power. The home page is a 3D drafting table with a section for each project.
+
+## Projects
+
+- [Detent](https://detentdesk.com/): A desk console that keeps people in charge of AI agents. Agents keep working, and anything that cannot be undone, such as a force push or a payment, waits for one full turn of a knob and a press. Devvrat designed the enclosure, controller board and approval flow.
+- [Ember Silicon](https://embersilicon.com/): A chip company in early stages, building an AI chip around the "Text Is the Cache" idea: keep only the words of a conversation and rebuild the model's memory when it is needed, so each conversation uses far less GPU memory.
+- [Reconfigurable FPGA processor](https://devvratpathak.com/): A processor written in Verilog for the Nexys A7 board, with four compute engines (orbital physics, wireframe 3D, AES encryption, ray tracing) that the board swaps between while running, using partial reconfiguration.
+
+## Research and writing
+
+- [Big Tech, Surveillance, and the New Colonialism](https://devvratpathak.com/): A research paper, written with a mentor and under journal review. It argues that when private firms decide who is suspected, tracked or detained, they exercise powers once held only by the state, and names this "corporate-delegated sovereignty". Case studies: the East India Company, Palantir's predictive policing in Los Angeles, and Clearview AI.
+- [In the Name Of](https://devvratpathak.com/in-the-name-of/): A two-volume world history in progress about what religion did to empires and what empires did to religion. Nine parts, from Legitimacy to New Altars. The page is an interactive scroll built around Thomas Cole's paintings and needs WebGL.
+- [The Civic Lens](https://civiclens.blog/): A blog of legal commentary on odd cases where the law meets situations it never anticipated, explained through real court cases.
+
+## Notes
+
+- The home page uses WebGL for the 3D scene. All text content is also present in the page HTML.
+- Status: Detent is a prototype-stage product, and the research paper is under review, not published.
